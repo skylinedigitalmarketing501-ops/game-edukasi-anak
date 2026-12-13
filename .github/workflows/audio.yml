@@ -1,0 +1,45 @@
+name: Lughati Kids Audio
+on:
+  workflow_dispatch:
+    inputs:
+      batch:
+        description: Kelompok rekaman
+        type: choice
+        options: [pilot, lanjutan, kata, huruf, harakat, semua]
+      script:
+        description: Naskah delapan buah pertama
+        type: choice
+        options: [arab, indo, asli]
+      generate:
+        description: Gunakan kredit ElevenLabs untuk membuat MP3
+        type: boolean
+        default: false
+permissions:
+  contents: read
+concurrency:
+  group: lughati-audio
+  cancel-in-progress: false
+jobs:
+  audio:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 180
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Rencana produksi
+        run: python3 studio/generate.py --batch "${{ inputs.batch }}" --script "${{ inputs.script }}"
+      - name: Buat draf audio
+        if: inputs.generate
+        env:
+          ELEVENLABS_API_KEY: ${{ secrets.ELEVENLABS_API_KEY }}
+          USTADZ_ID: ${{ vars.USTADZ_ID }}
+          USTADZAH_ID: ${{ vars.USTADZAH_ID }}
+        run: python3 studio/generate.py --batch "${{ inputs.batch }}" --script "${{ inputs.script }}" --generate
+      - uses: actions/upload-artifact@v4
+        if: always() && inputs.generate
+        with:
+          name: rekaman-${{ inputs.batch }}-${{ github.run_id }}
+          path: drafts/${{ inputs.script }}/
+          retention-days: 14
