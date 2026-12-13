@@ -1,0 +1,34 @@
+LUGHATI KIDS • Panduan pengisi suara
+====================================
+
+Mulai dari 01-pilot.txt. Delapan baris ini sama dengan delapan baris pertama
+02-mufradat.txt. Setelah uji coba, lanjutkan mulai baris ke-9. Rekam masing-masing
+kata sebagai satu berkas terpisah untuk suara laki-laki dan perempuan.
+
+Arahan siap salin
+-----------------
+Bacakan hanya teks Arab yang diberikan, satu kali, dengan bahasa Arab fusha.
+Gunakan suara dewasa yang ramah, hangat, jelas dan alami untuk anak usia 4–12 tahun.
+Tempo tenang tanpa bernyanyi. Jaga makhraj, panjang pendek vokal dan tasydid.
+Jangan tambahkan salam, angka urut, terjemahan, pengulangan, musik atau efek suara.
+Untuk mufradat gunakan bacaan berhenti yang disepakati guru. Untuk nama huruf
+bacakan nama lengkapnya. Untuk latihan harakat bunyikan contoh persis termasuk
+vokal akhir, tanwin dan mad, jangan baca nama tandanya.
+
+Produksi
+--------
+1. Pastikan pengajar memeriksa naskah dan contoh cara baca sebelum rekaman massal.
+   Hanya salin satu baris Arab per klip. Jangan bacakan nama file atau petunjuk.
+2. Ikuti rekaman.csv. File TXT berisi teks Arab saja. Gunakan MP3 mono 44,1 kHz
+   96 kbps, ruangan tenang, volume stabil, jeda pendek di tepi, tanpa bunyi terpotong.
+3. Contoh struktur ZIP
+   Ustadz/apel.mp3
+   Ustadzah/apel.mp3
+   rekaman.csv
+4. Isi kolom Cek guru L dan Cek guru P dengan OK hanya setelah masing-masing
+   rekaman ditinjau pengajar. Kosongkan jika belum. Pastikan izin pengisi suara
+   mencakup distribusi di aplikasi dan repositori publik sebelum mengirim.
+5. Kirim ZIP per kelompok. Uji pertama 8 kata × 2 suara. Sasaran 520 kata × 2
+   = 1.040 klip. Tambahan 28 nama huruf serta 300 latihan bunyi per suara.
+   Huruf sambung menggunakan ulang rekaman nama huruf. Kata pendek menggunakan
+   ulang rekaman mufradat. Tidak perlu merekam klip ganda.

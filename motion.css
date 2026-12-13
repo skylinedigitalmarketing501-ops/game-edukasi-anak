@@ -1,0 +1,272 @@
+.academy .toy {
+  position: relative;
+  isolation: isolate;
+  width: min(158px, 100%);
+  aspect-ratio: 1;
+  margin: 10px auto 18px;
+  background: linear-gradient(155deg, #fff, #fff 57%, #f8fbfa);
+  border-radius: 27%;
+  box-shadow:
+    0 5px #d2e3e8,
+    0 10px 14px #2245581a;
+  display: grid;
+  place-items: center;
+  container-type: inline-size;
+}
+.academy .answers .toy,
+.academy article .toy {
+  width: min(114px, 100%);
+}
+.academy .sprite {
+  width: 96%;
+  height: 96%;
+  background-size: 400% 400%;
+  background-repeat: no-repeat;
+  border-radius: 22%;
+}
+.academy .toy img {
+  width: 82%;
+  height: auto;
+  margin: 0;
+  border-radius: 0;
+  filter: drop-shadow(0 6px 4px #31425822);
+}
+.academy .hint {
+  background: radial-gradient(circle at 40% 28%, white, #fff4d9 85%);
+}
+.academy .hint img {
+  position: absolute;
+  left: 5%;
+  top: 6%;
+  width: 64%;
+  transform: rotate(-7deg);
+}
+.academy .hint img + img {
+  width: 46%;
+  left: auto;
+  right: 3%;
+  top: 35%;
+  transform: rotate(9deg);
+}
+.hint figcaption {
+  position: absolute;
+  bottom: 3%;
+  font-size: 12cqi;
+  color: #775127;
+}
+.paint {
+  width: 72%;
+  aspect-ratio: 1;
+  border-radius: 49% 40% 52% 44%;
+  transform: rotate(20deg);
+  background-image:
+    radial-gradient(ellipse 20% 12% at 28% 27%, #fff9, transparent),
+    linear-gradient(#fff1, transparent);
+  box-shadow:
+    inset -5px -9px 12px #0002,
+    inset 4px 5px 6px #fff4,
+    0 6px 7px #3355aa29;
+}
+.number {
+  font: 900 51cqi/1 Nunito;
+  color: #ee886b;
+  text-shadow:
+    0 2px #d66549,
+    0 4px #bd5439,
+    0 7px 5px #7637194a;
+  transform: rotate(-7deg);
+}
+.academy .answers button:has(.toy) {
+  padding: 6px;
+}
+.academy details[open] {
+  background: #edf8ff;
+  border-radius: 20px;
+  padding-bottom: 5px;
+}
+@media (prefers-reduced-motion: no-preference) {
+  @keyframes turnCard {
+    from {
+      transform: perspective(600px) rotateY(-85deg);
+      opacity: 0.45;
+    }
+  }
+  @keyframes hopIn {
+    0% {
+      opacity: 0;
+      transform: translateY(18px) scale(0.82);
+    }
+    68% {
+      transform: translateY(-3px) scale(1.04);
+    }
+  }
+  @keyframes popIn {
+    0% {
+      transform: scale(0.6);
+    }
+    65% {
+      transform: scale(1.15);
+    }
+  }
+  @keyframes unfold {
+    from {
+      opacity: 0;
+      transform: perspective(500px) rotateX(-75deg);
+    }
+  }
+  @keyframes stamp {
+    from {
+      transform: scale(1.12);
+      opacity: 0.35;
+    }
+  }
+  @keyframes sparkle {
+    0% {
+      opacity: 0;
+      transform: translateY(30px) scale(0.25);
+    }
+    60% {
+      opacity: 1;
+    }
+    100% {
+      opacity: 0;
+      transform: translateY(-32px) scale(1.1);
+    }
+  }
+  @keyframes fly {
+    from {
+      transform: translateX(24px);
+      opacity: 0;
+    }
+  }
+  @keyframes ink {
+    from {
+      box-shadow: 0 0 0 8px #60d1b5;
+    }
+    to {
+      box-shadow: 0 0 0 1px #60d1b500;
+    }
+  }
+  @keyframes floatToy {
+    to {
+      translate: 0 -5px;
+    }
+  }
+  .task[data-game="0"][data-revealed="true"] > .toy,
+  .task[data-game="0"] > h2,
+  .memory [data-flip="open"] {
+    animation: turnCard 0.38s ease-out;
+  }
+  .mode1 button,
+  .mode8 button {
+    animation: hopIn 0.38s backwards;
+  }
+  .mode1 button:nth-child(even),
+  .mode8 button:nth-child(even) {
+    animation-delay: 0.08s;
+  }
+  .task[data-stage="2"] details[open] [lang="ar"],
+  .task[data-stage="2"] audio + button,
+  .assembled {
+    animation: popIn 0.3s;
+  }
+  .memory [data-flip="paired"] {
+    background: #b2f6d1;
+    animation: stamp 0.32s;
+  }
+  .mode5 button > div {
+    animation: floatToy 1s ease-in-out infinite alternate;
+  }
+  .chest,
+  .prize,
+  .mode6 button {
+    animation: unfold 0.37s;
+    transform-origin: bottom;
+  }
+  .clock {
+    animation: stamp 0.24s;
+  }
+  .mode8 button {
+    animation-name: fly;
+  }
+  .trace [lang="ar"] {
+    animation: stamp 0.6s;
+  }
+  .trace[data-ink="true"] {
+    animation: ink 0.65s;
+  }
+  .bridge [data-current="true"] {
+    animation: hopIn 0.44s;
+  }
+  .task[data-game="11"] > progress,
+  .task[data-game="11"] > .answers {
+    animation: fly 0.36s;
+  }
+  .task [role="status"] {
+    animation: hopIn 0.3s;
+    position: relative;
+  }
+  .task [data-right="true"]::before,
+  .panel > img[src$="star.webp"] {
+    animation: popIn 0.4s;
+  }
+  .task [data-right="true"]::before {
+    content: "✦　✧　★　✧　✦";
+    color: #e9a12c;
+    pointer-events: none;
+    position: absolute;
+    top: 12%;
+    left: 0;
+    right: 0;
+    opacity: 0;
+    animation: sparkle 0.86s;
+    z-index: 2;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .academy *,
+  .academy *::before {
+    animation: none !important;
+    transition: none !important;
+  }
+}
+.teacup {
+  position: relative;
+  width: 58%;
+  height: 51%;
+  margin-right: 8%;
+  background: linear-gradient(
+    105deg,
+    #77b3c8,
+    #bde8f4 28%,
+    #74bdd4 72%,
+    #528fa7
+  );
+  box-shadow:
+    inset 0 -5px 10px #12345622,
+    0 10px 8px #33556627;
+  border-radius: 10% 10% 46% 46%;
+}
+.teacup::before {
+  content: "";
+  position: absolute;
+  top: -11%;
+  width: 100%;
+  height: 31%;
+  left: 0;
+  background: radial-gradient(ellipse at 45% 100%, #e0f5fb, #5897af);
+  border: 4cqi solid #ace0ef;
+  box-sizing: border-box;
+  border-radius: 50%;
+}
+.teacup::after {
+  content: "";
+  position: absolute;
+  border: 6cqi solid #78bcd0;
+  right: -32%;
+  top: 8%;
+  width: 33%;
+  height: 42%;
+  border-radius: 50%;
+  z-index: -1;
+}

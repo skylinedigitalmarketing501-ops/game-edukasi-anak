@@ -15,8 +15,9 @@
   },
   "scripts": {
     "dev": "vite",
-    "build": "tsc --noEmit && vite build && node cache.mjs",
-    "preview": "vite preview"
+    "build": "node check-art.mjs && tsc --noEmit && vite build && node cache.mjs",
+    "preview": "vite preview",
+    "studio": "node studio.mjs"
   },
   "type": "module"
 }

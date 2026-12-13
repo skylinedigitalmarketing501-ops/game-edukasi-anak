@@ -21,3 +21,11 @@ Untuk pengujian browser instal Playwright Python dengan `pip install playwright`
 Tanpa rekaman yang disetujui, pendamping membuka kartu Tebak Suara, membacakan lalu menutup petunjuk. Tempatkan rekaman di public/audio/Ustadz atau public/audio/Ustadzah. Gunakan nama key dari lessons.tsx diikuti .mp3. Tambahkan path seperti "Ustadz/apel.mp3" ke array approved.json lalu build ulang. Jangan mengubah posisi entri tanpa migrasi key progres dan audio. Tidak ada rekaman bawaan atau TTS.
 
 Ikon Microsoft Fluent Emoji melalui @lobehub/fluent-emoji-3d dibundel dari kode gambar di words.txt. Warna dan angka digambar langsung. Font Nunito dan Noto Naskh Arabic melalui Fontsource. Lisensi di public.
+
+## Visual, gerak, dan produksi suara
+
+Kamus dan kartu menggunakan 520 visual berbeda. Sembilan lembar WebP masing-masing memuat 16 objek baru. Ada juga 129 ikon 3D, 201 pasangan simbol, 15 contoh warna, 30 angka dan sebuah cangkir berbasis CSS. Simbol membantu diskusi bersama pendamping dan tidak menjadi pilihan Tebak Gambar. Ikon bersumber dari paket Fluent Emoji yang terkunci di package-lock.json. Pemetaan di art.tsx dan symbols.txt menggunakan urutan words.txt. Jalankan npm run build untuk memeriksa duplikasi pemetaan dan kelengkapan berkas. Pemeriksaan otomatis tidak menilai makna visual dan pelafalan.
+
+Setiap mini-game mempunyai animasi yang mengikuti preferensi pengurangan gerak perangkat. Saat preview berjalan, jalankan python test.py untuk alur offline dan python test-motion.py untuk gerak normal.
+
+Lihat studio/BACA-DULU.txt untuk rekaman. npm run studio membuat ulang CSV dan teks dari materi. Simpan hasil penilaian guru terpisah agar tidak tertimpa. Hanya masukkan rekaman yang sudah disetujui dan diizinkan untuk distribusi publik ke public/audio dan approved.json. Saat ada audio, ffprobe wajib tersedia untuk pemeriksaan MP3, durasi dan duplikasi. Pemeriksaan berkas tidak menggantikan persetujuan guru. Sampai klip tersedia, pendamping membacakan dengan membuka petunjuk.

@@ -1,3 +1,5 @@
+import { Art } from "./art";
+import "./motion.css";
 import { useState, useEffect, useRef } from "react";
 import {
   all,
@@ -11,7 +13,7 @@ import {
 import approved from "./approved.json";
 import "./academy.css";
 const path = [0, 1, 2, 3, 4, 5, 6, 10, 7, 11];
-const visible = (c: Card) => !!(c.icon || c.color || c.num);
+const visible = (c: Card) => !!(c.cup || c.tile || c.icon || c.color || c.num);
 const pics = all.filter(visible);
 const memoryKey = "lughati-v2";
 const start = {
@@ -29,15 +31,6 @@ function read() {
     return start;
   }
 }
-function Art({ c }: { c: Card }) {
-  return c.icon ? (
-    <img alt={c.id} src={c.icon} />
-  ) : c.color ? (
-    <i aria-label={c.id} style={{ background: c.color }} />
-  ) : c.num ? (
-    <strong>{c.num}</strong>
-  ) : null;
-}
 const arab = (c: Card) => (
   <div lang="ar" dir="rtl">
     {c.ar}
@@ -47,12 +40,19 @@ function Listen({ c, voice }: { c: Card; voice: string }) {
   const [reveal, set] = useState(false),
     [failed, error] = useState(false);
   const ref = useRef<HTMLAudioElement>(null);
-  const src = voice + "/" + c.key + ".mp3";
+  const src = voice + "/" + c.key.replace(/^join-/, "") + ".mp3";
   if (!failed && (approved as string[]).includes(src))
     return (
       <>
         <audio ref={ref} src={"./audio/" + src} onError={() => error(true)} />
-        <button onClick={() => ref.current?.play().catch(() => error(true))}>
+        <button
+          onClick={() => {
+            if (ref.current) {
+              ref.current.currentTime = 0;
+              ref.current.play().catch(() => error(true));
+            }
+          }}
+        >
           ▶ Dengarkan
         </button>
       </>
@@ -74,7 +74,7 @@ function Trace({ c, answer }: { c: Card; answer: (v: boolean) => void }) {
   return (
     <>
       <p>Ikuti bentuk huruf {c.id} dengan jari. Minta pendamping memeriksa.</p>
-      <div className="trace">
+      <div className="trace" data-ink={drawn}>
         {arab(c)}
         <canvas
           ref={ref}
@@ -150,6 +150,13 @@ function Memory({
         {deck.map(({ c, a }, i) => (
           <button
             key={i}
+            data-flip={
+              pairs.includes(c.key)
+                ? "paired"
+                : open.includes(i)
+                  ? "open"
+                  : "closed"
+            }
             disabled={
               open.includes(i) || pairs.includes(c.key) || open.length === 2
             }
@@ -192,7 +199,7 @@ function Spell({ c, answer }: { c: Card; answer: (v: boolean) => void }) {
     <>
       <p>Susun huruf dari kanan tanpa harakat dan spasi</p>
       <h2>{c.id}</h2>
-      <div lang="ar" dir="rtl">
+      <div className="assembled" key={word} lang="ar" dir="rtl">
         {word || "…"}
       </div>
       <div dir="rtl">
@@ -267,7 +274,7 @@ function Round({ cards, pool, mode, prefs, complete }: Props) {
     return worlds.find((w) => w.cards.includes(v))?.name;
   }
   function picture(v: Card) {
-    return v.icon || v.color || v.num;
+    return v.cup || v.tile || v.icon || v.color || v.num;
   }
   useEffect(() => {
     if (kind !== 7 || result !== null) return;
@@ -295,7 +302,13 @@ function Round({ cards, pool, mode, prefs, complete }: Props) {
       <Memory cards={deck} finish={(n) => complete(n, deck.length, [], [])} />
     );
   return (
-    <div key={pos} className="task">
+    <div
+      key={pos}
+      className="task"
+      data-game={mode}
+      data-stage={kind}
+      data-revealed={show}
+    >
       <progress max={deck.length} value={pos + 1} />
       <div>
         {pos + 1} / {deck.length}
@@ -303,14 +316,19 @@ function Round({ cards, pool, mode, prefs, complete }: Props) {
       {mode === 10 && (
         <div className="bridge">
           {deck.map((_, i) => (
-            <i key={i} className={i <= pos ? "on" : ""}>
+            <i
+              key={i}
+              data-current={i === pos}
+              className={i <= pos ? "on" : ""}
+            >
               {i < pos ? "✓" : i + 1}
             </i>
           ))}
         </div>
       )}
       {result !== null ? (
-        <div role="status">
+        <div role="status" data-right={result}>
+          <Art c={c} />
           <h2>
             {result
               ? "Masyaallah, tepat!"
@@ -359,7 +377,11 @@ function Round({ cards, pool, mode, prefs, complete }: Props) {
         <Spell c={c} answer={judge} />
       ) : (
         <>
-          {kind === 7 && <h2>{left} detik</h2>}
+          {kind === 7 && (
+            <h2 className="clock" key={left}>
+              {left} detik
+            </h2>
+          )}
           {kind === 2 ? (
             <Listen c={c} voice={prefs.voice} />
           ) : kind === 6 ? (
@@ -369,7 +391,7 @@ function Round({ cards, pool, mode, prefs, complete }: Props) {
                   Buka peti misteri
                 </button>
               ) : (
-                <p>Temukan arti kata di dalam peti</p>
+                <p className="prize">Temukan arti kata di dalam peti</p>
               )}
               {show && arab(c)}
             </>
@@ -826,7 +848,7 @@ export default function Academy() {
                   <>
                     <input
                       aria-label="Cari kata"
-                      placeholder="Cari kata Arab atau Indonesia"
+                      placeholder="Cari Arab atau Indonesia"
                       value={term}
                       onChange={(e) => find(e.target.value)}
                     />

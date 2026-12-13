@@ -202,16 +202,3 @@ input {
   border: 6px solid #ab692a;
   border-radius: 40px 40px 14px 14px;
 }
-@media (prefers-reduced-motion: no-preference) {
-  .mode5 button {
-    animation: bob 2s ease-in-out infinite alternate;
-  }
-  .mode5 button:nth-child(2) {
-    animation-delay: -1s;
-  }
-  @keyframes bob {
-    to {
-      transform: translateY(-7px);
-    }
-  }
-}

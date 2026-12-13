@@ -1,3 +1,4 @@
+import { visual } from "./art";
 import raw from "./words.txt?raw";
 declare const __ICONS__: Record<string, string>;
 const icons = __ICONS__;
@@ -6,6 +7,9 @@ export type Card = {
   id: string;
   key: string;
   icon?: string;
+  tile?: [string, number];
+  clue?: string[];
+  cup?: boolean;
   color?: string;
   num?: number;
 };
@@ -26,7 +30,7 @@ export const worlds = raw
         ar,
         id: tail.replace(/\p{Extended_Pictographic}/gu, "").trim(),
         key: w === 0 && j < 8 ? tail.split(" ")[0] : w + "-" + j,
-        icon: icon && icons[icon],
+        ...visual(w, j, icon, icons),
         color: w === 9 ? "#" + colors[j] : undefined,
         num: w === 10 ? j + 1 : undefined,
       };

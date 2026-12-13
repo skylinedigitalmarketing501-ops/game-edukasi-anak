@@ -50,6 +50,12 @@ with sync_playwright() as pw:
         p.get_by_text(text,exact=True).first.click()
     click('Kamus')
     assert p.locator('article').count()==520
+    assert p.locator('article figure').count()==520
+    assert p.locator('.sprite').count()==144
+    assert p.locator('.hint').count()==201
+    p.evaluate('Promise.all(Array.from(document.images,im=>im.decode()))')
+    p.evaluate('Promise.all([...new Set(Array.from(document.querySelectorAll(".sprite"),el=>getComputedStyle(el).backgroundImage.slice(5,-2)))].map(src=>{const im=new Image();im.src=src;return im.decode()}))')
+    assert p.evaluate('document.documentElement.scrollWidth')<=360
     p.locator('input').fill('تفاح')
     assert 'apel' in p.locator('article').first.inner_text()
     click('Mufradat')

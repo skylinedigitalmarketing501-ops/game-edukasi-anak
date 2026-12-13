@@ -1,0 +1,21 @@
+from playwright.sync_api import sync_playwright
+with sync_playwright() as pw:
+    b=pw.chromium.launch(executable_path=__import__('os').getenv('CHROME'),args=['--no-sandbox'])
+    p=b.new_page(viewport=dict(width=360,height=780))
+    p.set_default_timeout(6000)
+    p.goto('http://127.0.0.1:4173')
+    p.get_by_text('Kamus',exact=True).click()
+    p.wait_for_load_state("networkidle")
+    p.get_by_text('Permainan',exact=True).click()
+    p.evaluate("window.moves=[];document.addEventListener('animationstart',e=>moves.push(e.animationName))")
+    for i in range(12):
+        p.evaluate('moves=[]')
+        p.locator('.grid button').nth(i).click()
+        if i==0:p.get_by_text('Balik kartu').click()
+        if i==2:p.locator('summary').click()
+        if i==3:p.locator('.memory button').first.click()
+        if i==4:p.locator('.task button:has(b)').first.click()
+        if i==5:p.locator('.answers button').first.click()
+        p.wait_for_function('moves.some(m=>m!=="enter")')
+        print(i,p.evaluate('moves'))
+        p.get_by_text('← Kembali').click()
