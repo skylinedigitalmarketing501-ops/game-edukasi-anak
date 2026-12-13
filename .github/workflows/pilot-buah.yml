@@ -1,0 +1,35 @@
+name: Kebun Buah 16
+on:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/pilot-buah.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  pilot:
+    if: github.ref == 'refs/heads/main' && (github.event_name == 'workflow_dispatch' || github.event.before == '502b0fc9c16311ac9133e8c5321929e94e7148a6')
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Periksa konfigurasi dan buat 16 MP3
+        env:
+          ELEVENLABS_API_KEY: ${{ secrets.ELEVENLABS_API_KEY }}
+          USTADZ_ID: R86jddkroI9bJwXFfjsr
+          USTADZAH_ID: m6elNOMAsoqePTs244dg
+        run: |
+          if [ -z "$ELEVENLABS_API_KEY" ]; then
+            echo "::error::ELEVENLABS_API_KEY belum disetel"
+            exit 1
+          fi
+          python3 studio/generate.py --batch pilot --script arab --generate
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: Kebun-Buah-16
+          path: drafts/arab/
+          retention-days: 14
+          if-no-files-found: ignore
