@@ -1,13 +1,23 @@
-# Lughati Kids — Kebun Buah
+# Lughati Kids
 
-Pilot level 1 untuk anak usia 4–12 tahun. Belajar bersama pendamping bagi anak yang belum bisa membaca. Delapan kartu dalam dua kelompok, kuis acak dan latihan ulang. Skor terbaik hanya untuk kuis lengkap. Progres tersimpan di localStorage pada peramban yang sama.
+PWA React dan TypeScript untuk belajar bahasa Arab bersama pendamping. Tanpa akun, iklan, analitik, musik, atau permintaan mikrofon.
 
-Gunakan Node 24, jalankan `npm ci` lalu `npm run dev`. Untuk PWA jalankan `npm run build` dan `npm run preview`. Buka http://localhost:4173 saat online pertama kali. Hosting statis memerlukan HTTPS di luar localhost. Folder dist berisi hasil build.
+## Menjalankan aplikasi
 
-Untuk uji, instal Playwright Python dan Chromium dengan `pip install playwright` dan `python -m playwright install chromium`. Saat preview aktif jalankan `python test.py`. Variabel CHROME opsional menunjuk ke executable Chromium.
+Gunakan Node 24. Jalankan `npm ci`, lalu `npm run dev`. Untuk menguji PWA jalankan `npm run build` dan `npm run preview -- --host 127.0.0.1`. Buka http://127.0.0.1:4173/ saat terhubung sebelum memakai mode offline. Gunakan HTTPS untuk hosting statis folder dist. Setelah pembaruan, tutup semua tab lama lalu buka kembali agar service worker baru aktif.
 
-## Produksi konten
+Untuk pengujian browser instal Playwright Python dengan `pip install playwright` dan `python -m playwright install chromium`. Jalankan `python test.py` saat preview aktif. CHROME opsional menunjuk ke executable Chromium. Tes memeriksa dua alur lengkap pilot, pencarian kamus, akses 20 level dan interaksi awal setiap permainan dalam mode offline.
 
-Materi dan transliterasi waqaf masih perlu diperiksa pengajar Arab. Simpan rekaman Arab tanpa musik yang sudah disetujui di public/audio/Ustadz/apel.mp3 dan public/audio/Ustadzah/apel.mp3 mengikuti nama dasar WebP tiap buah. Tambahkan path relatif seperti "Ustadz/apel.mp3" ke array approved.json lalu build kembali. Belum ada rekaman yang disertakan. Tanpa TTS, akun, iklan, atau analitik.
+## Materi
 
-Ilustrasi Microsoft Fluent Emoji melalui @lobehub/fluent-emoji-3d. Font Nunito dan Noto Naskh Arabic melalui Fontsource. Lisensi di public.
+- 520 entri Arab–Indonesia dalam 17 kategori di words.txt. Build memeriksa jumlah per kategori, format dan duplikasi Arab setelah normalisasi Unicode. Daftar ini disusun mengikuti kuota CCDD. Perlu telaah pengajar untuk arti, harakat, bentuk kata, dan transliterasi sebelum penggunaan resmi. Kata kerja memakai bentuk lampau orang ketiga tunggal laki-laki.
+- Pilih dunia dan kelompok lima kata. Sepuluh level tersedia per kelompok. Final mengambil sampel dari seluruh dunia. Tebak Gambar memakai kartu visual yang tersedia. Kelompok tanpa ilustrasi berlatih memasangkan arti. Ilustrasi profesi berupa alat atau benda terkait. Kategori makhluk hidup memakai teks.
+- Tujuh kelompok huruf, huruf mirip, suara, evaluasi, fathah, kasrah, dhammah, tanwin, sukun, tasydid, mad dasar, bentuk sambung, kata pendek dan final. Latihan pola bunyi memakai contoh suku kata. Papan tulis memerlukan pemeriksaan pendamping.
+- Menu Permainan membuka 12 mode bebas. Time Attack memakai batas 10–45 detik per soal. Mode lain tanpa timer. Pilot lama tetap tersedia dari Beranda atau lewat #buah.
+- Progres tersimpan di localStorage per perangkat setelah ronde selesai. Pilot memiliki penyimpanan terpisah. Jawaban tepat memberi 5 XP, bintang memakai hasil terbaik. Latihan ulang menjadwalkan kata hari ini, lalu 1, 3, 7, 14 dan 30 hari. Memory Card menghitung pasangan yang tidak pernah salah dan tidak mengubah jadwal.
+
+## Rekaman dan aset
+
+Tanpa rekaman yang disetujui, pendamping membuka kartu Tebak Suara, membacakan lalu menutup petunjuk. Tempatkan rekaman di public/audio/Ustadz atau public/audio/Ustadzah. Gunakan nama key dari lessons.tsx diikuti .mp3. Tambahkan path seperti "Ustadz/apel.mp3" ke array approved.json lalu build ulang. Jangan mengubah posisi entri tanpa migrasi key progres dan audio. Tidak ada rekaman bawaan atau TTS.
+
+Ikon Microsoft Fluent Emoji melalui @lobehub/fluent-emoji-3d dibundel dari kode gambar di words.txt. Warna dan angka digambar langsung. Font Nunito dan Noto Naskh Arabic melalui Fontsource. Lisensi di public.

@@ -1,3 +1,4 @@
+import Academy from "./Academy";
 import { createRoot } from "react-dom/client";
 import { useState, useEffect } from "react";
 import "@fontsource/nunito/latin-900.css";
@@ -116,6 +117,9 @@ function App() {
           <span key={j}>{img(v)}</span>
         ))}
       </div>
+      <a href="./" style={{ display: "block", textAlign: "center" }}>
+        ← Semua dunia
+      </a>
       <header>
         <button
           className="logo"
@@ -333,6 +337,8 @@ function App() {
     </>
   );
 }
-createRoot(document.getElementById("root")!).render(<App />);
+createRoot(document.getElementById("root")!).render(
+  location.hash === "#buah" ? <App /> : <Academy />,
+);
 if (import.meta.env.PROD && "serviceWorker" in navigator)
   navigator.serviceWorker.register("./sw.js");

@@ -7,7 +7,7 @@ with sync_playwright() as pw:
         p.on("requestfailed",lambda r:print(r.url,r.failure))
         p.on("pageerror",lambda e: print(e))
         p.emulate_media(reduced_motion="reduce")
-        p.goto('http://localhost:4173')
+        p.goto('http://127.0.0.1:4173/#buah')
         p.evaluate('navigator.serviceWorker.ready.then(()=>true)')
         p.locator('.switch button').nth(n-2).click()
         def go():
@@ -38,3 +38,64 @@ with sync_playwright() as pw:
         assert p.locator('h1').inner_text()=='1 / 1'
         print('OK',width)
         p.close()
+    p=b.new_page(viewport=dict(width=360,height=800),reduced_motion='reduce')
+    p.set_default_timeout(3500)
+    errors=[]
+    p.on("pageerror",lambda e:errors.append(str(e)))
+    p.goto('http://127.0.0.1:4173')
+    p.evaluate('navigator.serviceWorker.ready.then(()=>true)')
+    p.context.set_offline(True)
+    p.reload()
+    def click(text):
+        p.get_by_text(text,exact=True).first.click()
+    click('Kamus')
+    assert p.locator('article').count()==520
+    p.locator('input').fill('تفاح')
+    assert 'apel' in p.locator('article').first.inner_text()
+    click('Mufradat')
+    assert p.locator('.grid button').count()==17
+    click('Hijaiyah')
+    assert p.locator('.grid button').count()==20
+    for i in range(20):
+        p.locator('.grid button').nth(i).click()
+        assert p.locator('.strip article').count()>=4
+    p.locator('.grid button').nth(9).click()
+    click('Latihan level 10')
+    assert p.locator('progress').get_attribute('max')=='28'
+    click('← Kembali')
+    click('Permainan')
+    for m in range(12):
+        p.locator('.grid button').nth(m).click()
+        assert p.evaluate('document.documentElement.scrollWidth')<=360,m
+        if m==0:
+            for j in range(10):
+                click('Balik kartu')
+                click('Lanjut →')
+            click('Selesai')
+            continue
+        elif m==3:
+            p.locator('.memory button').nth(0).click()
+            p.locator('.memory button').nth(1).click()
+            p.locator('.primary').click()
+        elif m==4:
+            for tile in p.locator('.task button:has(b)').all():tile.click()
+            click('Periksa')
+        elif m==9:
+            box=p.locator('canvas').bounding_box()
+            p.mouse.move(box['x']+10,box['y']+10)
+            p.mouse.down()
+            p.mouse.move(box['x']+70,box['y']+80)
+            p.mouse.up()
+            click('Sudah diperiksa ✓')
+        else:
+            if m==6:click('Buka peti misteri')
+            if m==2:
+                p.locator('summary').click()
+                p.locator('summary').click()
+            p.locator('.answers button').first.click()
+        if m!=3:assert p.locator('[role=status]').is_visible()
+        click('← Kembali')
+    click('Progres')
+    assert '10 / 520' in p.locator('main').inner_text()
+    assert not errors,errors
+    print('OK 520, 17 worlds, 20 lessons, 12 modes offline')

@@ -1,0 +1,537 @@
+#Buah
+تُفَّاحَة apel 🍎
+مَوْزَة pisang 🍌
+بُرْتُقَالَة jeruk manis 🍊
+عِنَب anggur 🍇
+فَرَاوِلَة stroberi 🍓
+بِطِّيخ semangka 🍉
+مَانْجُو mangga 🥭
+كُمَّثْرَى pir 🍐
+أَنَانَاس nanas 🍍
+لَيْمُون lemon 🍋
+خَوْخ persik 🍑
+كَرَز ceri 🍒
+كِيوِي kiwi 🥝
+جَوْزُ الْهِنْد kelapa 🥥
+أَفُوكَادُو alpukat 🥑
+تَمْر kurma
+تِين tin
+رُمَّان delima
+مِشْمِش aprikot
+شَمَّام melon 🍈
+بَابَايَا pepaya
+جَوَافَة jambu biji
+تُوت murbei
+زَيْتُون zaitun 🫒
+بَرْقُوق plum
+تُوت أَزْرَق bluberi 🫐
+فَاكِهَةُ التِّنِّين buah naga
+دُورِيَان durian
+لِيتْشِي leci
+تَمْر هِنْدِيّ asam jawa
+#Hewan
+قِطّ kucing
+كَلْب anjing
+أَرْنَب kelinci
+حِصَان kuda
+بَقَرَة sapi betina
+غَنَم kawanan domba atau kambing
+مَاعِز kambing
+خَرُوف domba
+جَمَل unta
+حِمَار keledai
+فِيل gajah
+أَسَد singa
+نَمِر macan tutul
+بَبْر harimau
+زَرَافَة jerapah
+قِرْد monyet
+دُبّ beruang
+ذِئْب serigala
+ثَعْلَب rubah
+غَزَال kijang
+حِمَار وَحْشِيّ zebra
+كَنْغَر kanguru
+فَأْر tikus
+سِنْجَاب tupai
+قُنْفُذ landak mini
+دَجَاجَة ayam betina
+دِيك ayam jantan
+بَطَّة bebek
+إِوَزَّة angsa
+حَمَامَة merpati
+عُصْفُور burung kecil
+نَسْر burung nasar
+صَقْر alap-alap
+بُومَة burung hantu
+بَبَّغَاء burung beo
+طَاوُوس merak
+بِطْرِيق penguin
+سَمَكَة ikan
+حُوت paus
+دُلْفِين lumba-lumba
+قِرْش hiu
+أُخْطُبُوط gurita
+سُلَحْفَاة kura-kura
+تِمْسَاح buaya
+ثُعْبَان ular
+ضِفْدَع katak
+نَحْلَة lebah
+نَمْلَة semut
+فَرَاشَة kupu-kupu
+عَنْكَبُوت laba-laba
+#Tumbuhan
+شَجَرَة pohon 🌳
+زَهْرَة bunga 🌼
+وَرْدَة mawar 🌹
+وَرَقَة شَجَر daun 🍃
+جِذْر akar
+جِذْع batang pohon
+غُصْن dahan
+بَذْرَة biji
+بُرْعُم kuncup
+شَتْلَة bibit 🌱
+عُشْب rumput
+نَخْلَة pohon kurma 🌴
+صَبَّار kaktus 🌵
+خَيْزُرَان bambu
+صَنَوْبَر pinus 🌲
+يَاسَمِين melati
+دَوَّار الشَّمْس bunga matahari 🌻
+تُولِيب tulip 🌷
+زَنْبَق lili
+نَعْنَاع mint
+رَيْحَان selasih
+قَمْح gandum 🌾
+شَعِير jelai
+قُطْن kapas
+قَصَب السُّكَّر tebu
+بُنّ tanaman kopi
+قِرْفَة kayu manis
+زَنْجَبِيل jahe
+كُرْكُم kunyit
+قَرَنْفُل cengkih
+#Sayuran
+جَزَر wortel 🥕
+خِيَار mentimun 🥒
+طَمَاطِم tomat 🍅
+بَطَاطِس kentang 🥔
+بَصَل bawang bombai 🧅
+ثُوم bawang putih 🧄
+بَاذِنْجَان terung 🍆
+فُلْفُل حَارّ cabai 🌶
+فُلْفُل حُلْو paprika 🫑
+خَسّ selada 🥬
+مَلْفُوف kubis
+قَرْنَبِيط kembang kol
+بُرُوكُلِي brokoli 🥦
+سَبَانِخ bayam
+ذُرَة jagung 🌽
+بَازِلَّاء kacang polong
+فَاصُولِيَاء buncis
+يَقْطِين labu
+كُوسَا zukini
+فِجْل lobak
+بَامِيَة okra
+كَرَفْس seledri
+بَقْدُونِس peterseli
+بَطَاطَا حُلْوَة ubi jalar 🍠
+هِلْيَوْن asparagus
+#Profesi
+طَبِيب dokter 🩺
+مُمَرِّض perawat
+صَيْدَلِيّ apoteker 💊
+طَبِيب أَسْنَان dokter gigi
+طَبِيب بَيْطَرِيّ dokter hewan
+مُعَلِّم guru 📚
+مُدِير direktur
+مُهَنْدِس insinyur 📐
+مُهَنْدِس مِعْمَارِيّ arsitek
+بَنَّاء tukang bangunan 🧱
+نَجَّار tukang kayu 🪚
+حَدَّاد pandai besi 🔨
+خَيَّاط penjahit 🧵
+حَلَّاق tukang cukur ✂
+خَبَّاز pembuat roti 🍞
+طَبَّاخ juru masak 🍳
+مُزَارِع petani 🌾
+صَيَّاد سَمَك nelayan
+رَاعٍ penggembala
+بُسْتَانِيّ tukang kebun 🌱
+سَائِق pengemudi 🚗
+طَيَّار pilot ✈
+قُبْطَان kapten kapal 🚢
+شُرْطِيّ polisi 🚓
+رَجُل إِطْفَاء pemadam kebakaran 🚒
+حَارِس penjaga
+تَاجِر pedagang
+بَائِع penjual
+مُحَاسِب akuntan
+كَاتِب penulis 🖊
+صَحَفِيّ wartawan 📰
+مُصَوِّر fotografer 📷
+مُتَرْجِم penerjemah
+مُبَرْمِج pemrogram 💻
+مِيكَانِيكِيّ montir 🔧
+كَهْرَبَائِيّ teknisi listrik 💡
+سَبَّاك tukang pipa
+سَاعِي الْبَرِيد pengantar surat ✉
+أَمِين الْمَكْتَبَة pustakawan
+قَاضٍ hakim
+#Kendaraan
+سَيَّارَة mobil 🚗
+حَافِلَة bus 🚌
+قِطَار kereta api 🚆
+دَرَّاجَة sepeda 🚲
+دَرَّاجَة نَارِيَّة sepeda motor 🏍
+شَاحِنَة truk 🚚
+سَيَّارَة أُجْرَة taksi 🚕
+سَيَّارَة إِسْعَاف ambulans 🚑
+سَيَّارَة إِطْفَاء mobil pemadam 🚒
+سَيَّارَة شُرْطَة mobil polisi 🚓
+جَرَّار traktor 🚜
+طَائِرَة pesawat ✈
+مِرْوَحِيَّة helikopter 🚁
+مِنْطَاد balon udara
+سَفِينَة kapal 🚢
+قَارِب perahu
+غَوَّاصَة kapal selam
+زَوْرَق شِرَاعِيّ perahu layar ⛵
+دَرَّاجَة هَوَائِيَّة ثُلَاثِيَّة sepeda roda tiga
+مِتْرُو kereta bawah tanah 🚇
+تِرَام trem 🚊
+عَرَبَة gerobak
+زَلَّاجَة kereta luncur 🛷
+مَرْكَبَة فَضَائِيَّة wahana antariksa
+حَافِلَة مَدْرَسِيَّة bus sekolah
+#Makanan dan minuman
+خُبْز roti 🍞
+أَرُزّ nasi 🍚
+بَيْض telur 🥚
+لَحْم daging 🥩
+دَجَاج مَشْوِيّ ayam panggang
+سَمَك مَقْلِيّ ikan goreng
+حَسَاء sup 🍲
+سَلَطَة salad 🥗
+مَعْكَرُونَة pasta 🍝
+شَعِيرِيَّة mi halus
+جُبْن keju 🧀
+زُبْدَة mentega 🧈
+عَسَل madu 🍯
+مُرَبَّى selai
+سُكَّر gula
+مِلْح garam 🧂
+زَيْت minyak
+دَقِيق tepung
+فَطِيرَة pai 🥧
+كَعْكَة kue 🍰
+بِسْكُوِيت biskuit 🍪
+حَلْوَى permen 🍬
+شُوكُولَاتَة cokelat 🍫
+مُثَلَّجَات es krim 🍨
+فُشَار berondong jagung 🍿
+شَطِيرَة roti lapis 🥪
+بِيتْزَا piza 🍕
+فُول سُودَانِيّ kacang tanah 🥜
+لَوْز almon
+عَدَس lentil
+مَاء air 💧
+حَلِيب susu 🥛
+شَاي teh 🍵
+قَهْوَة kopi ☕
+عَصِير jus 🧃
+لَبَن زَبَادِيّ yoghurt
+شَرَاب minuman
+فَطُور sarapan
+غَدَاء makan siang
+عَشَاء makan malam
+#Benda rumah
+بَاب pintu 🚪
+نَافِذَة jendela 🪟
+مِفْتَاح kunci 🔑
+قُفْل gembok 🔒
+كُرْسِيّ kursi 🪑
+طَاوِلَة meja
+أَرِيكَة sofa 🛋
+سَرِير tempat tidur 🛏
+وِسَادَة bantal
+بِطَانِيَّة selimut
+خِزَانَة lemari
+مِرْآة cermin 🪞
+سِتَارَة tirai
+سَجَّادَة karpet
+مِصْبَاح lampu 💡
+سَاعَة جِدَار jam dinding 🕘
+مِرْوَحَة kipas
+مُكَيِّف pendingin ruangan
+تِلْفَاز televisi 📺
+هَاتِف telepon ☎
+ثَلَّاجَة kulkas
+فُرْن oven
+مَوْقِد kompor
+غَسَّالَة mesin cuci
+مِكْوَاة setrika
+مِكْنَسَة sapu 🧹
+دَلْو ember 🪣
+سَلَّة keranjang 🧺
+صُنْدُوق kotak 📦
+مِنْشَفَة handuk
+صَابُون sabun 🧼
+فُرْشَاة أَسْنَان sikat gigi 🪥
+مِشْط sisir
+صُنْبُور keran
+دُشّ pancuran 🚿
+مِرْحَاض toilet 🚽
+طَبَق piring
+مِلْعَقَة sendok 🥄
+شَوْكَة garpu
+كُوب gelas
+فِنْجَان cangkir ☕
+إِبْرِيق teko 🫖
+قِدْر panci
+مِقْلَاة wajan 🍳
+زُجَاجَة botol
+مِفْرَش مَائِدَة taplak meja
+مِزْهَرِيَّة vas
+شَمْعَة lilin 🕯
+مِنَبِّه jam alarm ⏰
+مِظَلَّة payung ☂
+#Peralatan sekolah
+كِتَاب buku 📕
+دَفْتَر buku tulis 📓
+قَلَم pena 🖊
+قَلَم رَصَاص pensil ✏
+مِمْحَاة penghapus
+مِبْرَاة rautan
+مِسْطَرَة penggaris 📏
+مِقَصّ gunting ✂
+غِرَاء lem
+حَقِيبَة مَدْرَسِيَّة tas sekolah 🎒
+مِقْلَمَة tempat pensil
+سَبُّورَة papan tulis
+طَبْشُور kapur tulis
+وَرَق kertas 📄
+مَكْتَب meja belajar
+حَاسُوب komputer 🖥
+لَوْحَة مَفَاتِيح papan ketik ⌨
+فَأْرَة الْحَاسُوب tetikus komputer 🖱
+شَاشَة layar
+طَابِعَة pencetak 🖨
+آلَة حَاسِبَة kalkulator
+خَرِيطَة peta 🗺
+كُرَة أَرْضِيَّة globe 🌍
+قَامُوس kamus
+فِرْجَار jangka
+مِنْقَلَة busur derajat
+مِثْلَث segitiga 📐
+فُرْشَاة رَسْم kuas 🖌
+أَلْوَان cat warna 🎨
+مِلَفّ map berkas 📁
+مِشْبَك وَرَق penjepit kertas 📎
+دَبَّاسَة stapler
+شَرِيط لَاصِق selotip
+مِجْهَر mikroskop 🔬
+عَدَسَة مُكَبِّرَة kaca pembesar 🔍
+#Warna
+أَحْمَر merah
+أَزْرَق biru
+أَصْفَر kuning
+أَخْضَر hijau
+أَبْيَض putih
+أَسْوَد hitam
+بُنِّيّ warna cokelat
+بُرْتُقَالِيّ oranye
+بَنَفْسَجِيّ ungu
+وَرْدِيّ merah muda
+رَمَادِيّ abu-abu
+ذَهَبِيّ emas
+فِضِّيّ perak
+سَمَاوِيّ biru langit
+كَحْلِيّ biru dongker
+#Angka
+وَاحِد satu
+اِثْنَان dua
+ثَلَاثَة tiga
+أَرْبَعَة empat
+خَمْسَة lima
+سِتَّة enam
+سَبْعَة tujuh
+ثَمَانِيَة delapan
+تِسْعَة sembilan
+عَشَرَة sepuluh
+أَحَدَ عَشَرَ sebelas
+اِثْنَا عَشَرَ dua belas
+ثَلَاثَةَ عَشَرَ tiga belas
+أَرْبَعَةَ عَشَرَ empat belas
+خَمْسَةَ عَشَرَ lima belas
+سِتَّةَ عَشَرَ enam belas
+سَبْعَةَ عَشَرَ tujuh belas
+ثَمَانِيَةَ عَشَرَ delapan belas
+تِسْعَةَ عَشَرَ sembilan belas
+عِشْرُون dua puluh
+وَاحِد وَعِشْرُون dua puluh satu
+اِثْنَان وَعِشْرُون dua puluh dua
+ثَلَاثَة وَعِشْرُون dua puluh tiga
+أَرْبَعَة وَعِشْرُون dua puluh empat
+خَمْسَة وَعِشْرُون dua puluh lima
+سِتَّة وَعِشْرُون dua puluh enam
+سَبْعَة وَعِشْرُون dua puluh tujuh
+ثَمَانِيَة وَعِشْرُون dua puluh delapan
+تِسْعَة وَعِشْرُون dua puluh sembilan
+ثَلَاثُون tiga puluh
+#Anggota tubuh
+رَأْس kepala
+شَعْر rambut
+وَجْه wajah
+عَيْن mata
+أُذُن telinga
+أَنْف hidung
+فَم mulut
+لِسَان lidah
+سِنّ gigi
+شَفَة bibir
+خَدّ pipi
+ذَقَن dagu
+جَبْهَة dahi
+حَاجِب alis
+رَقَبَة leher
+كَتِف bahu
+ذِرَاع lengan
+مِرْفَق siku
+يَد tangan
+إِصْبَع jari
+ظُفْر kuku
+صَدْر dada
+بَطْن perut
+ظَهْر punggung
+قَلْب jantung
+سَاق tungkai bawah
+رُكْبَة lutut
+قَدَم kaki
+كَعْب mata kaki
+جِلْد kulit
+#Keluarga
+أَب ayah
+أُمّ ibu
+اِبْن anak laki-laki
+بِنْت anak perempuan
+أَخ saudara laki-laki
+أُخْت saudara perempuan
+جَدّ kakek
+جَدَّة nenek
+عَمّ paman dari ayah
+عَمَّة bibi dari ayah
+خَال paman dari ibu
+خَالَة bibi dari ibu
+حَفِيد cucu laki-laki
+حَفِيدَة cucu perempuan
+زَوْج suami
+زَوْجَة istri
+وَالِدَان kedua orang tua
+أُسْرَة keluarga
+طِفْل anak kecil
+رَضِيع bayi
+#Alam
+شَمْس matahari
+قَمَر bulan 🌙
+نَجْم bintang ⭐
+سَمَاء langit
+سَحَاب awan ☁
+مَطَر hujan 🌧
+ثَلْج salju ❄
+رِيَاح angin
+بَرْق kilat ⚡
+رَعْد guntur
+قَوْس قُزَح pelangi 🌈
+جَبَل gunung ⛰
+تَلّ bukit
+وَادٍ lembah
+نَهْر sungai
+بَحْر laut
+بُحَيْرَة danau
+شَاطِئ pantai 🏖
+جَزِيرَة pulau 🏝
+غَابَة hutan
+صَحْرَاء gurun 🏜
+رَمْل pasir
+حَجَر batu 🪨
+تُرَاب tanah
+كَهْف gua
+شَلَّال air terjun
+مَوْجَة ombak 🌊
+بُرْكَان gunung api 🌋
+لَيْل malam 🌃
+نَهَار siang
+#Lingkungan masjid
+مَسْجِد masjid 🕌
+مِئْذَنَة menara masjid
+قُبَّة kubah
+مِحْرَاب mihrab
+مِنْبَر mimbar
+مُصَلًّى musala
+مُصْحَف mushaf
+رَفّ rak
+سَجَّادَة صَلَاة sajadah
+قِبْلَة kiblat
+كَعْبَة Ka'bah 🕋
+وُضُوء wudu
+أَذَان azan
+إِقَامَة ikamah
+صَلَاة salat
+إِمَام imam
+مُؤَذِّن muazin
+صَفّ saf
+دُعَاء doa
+سَاحَة halaman
+#Kata kerja
+قَرَأَ membaca
+كَتَبَ menulis
+سَمِعَ mendengar
+رَأَى melihat
+تَكَلَّمَ berbicara
+جَلَسَ duduk
+قَامَ berdiri
+مَشَى berjalan
+رَكَضَ berlari
+قَفَزَ melompat
+لَعِبَ bermain
+نَامَ tidur
+اِسْتَيْقَظَ bangun tidur
+أَكَلَ makan
+شَرِبَ minum
+غَسَلَ mencuci
+فَتَحَ membuka
+أَغْلَقَ menutup
+دَخَلَ masuk
+خَرَجَ keluar
+ذَهَبَ pergi
+رَجَعَ pulang
+حَمَلَ membawa
+أَخَذَ mengambil
+أَعْطَى memberi
+سَاعَدَ membantu
+تَعَلَّمَ belajar
+رَسَمَ menggambar
+صَلَّى melaksanakan salat
+سَجَدَ bersujud
+#Kata sifat
+كَبِير besar
+صَغِير kecil
+طَوِيل panjang
+قَصِير pendek
+سَرِيع cepat
+بَطِيء lambat
+جَدِيد baru
+قَدِيم lama
+نَظِيف bersih
+مُتَّسِخ kotor
+حَارّ panas
+بَارِد dingin
+جَمِيل indah
+قَوِيّ kuat
+ضَعِيف lemah
+ثَقِيل berat
+خَفِيف ringan
+سَهْل mudah
+صَعْب sulit
+سَعِيد bahagia
